@@ -1,1 +1,1 @@
-GadgetSense blog
+Gadget Mist blog
