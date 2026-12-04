@@ -160,6 +160,13 @@ footer.site{border-top:1px solid var(--line)}
 .cards{display:grid;gap:16px;padding:8px 0 8px}
 @media(min-width:700px){.cards{grid-template-columns:1fr}}
 
+
+.author{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;
+  padding:16px;margin:34px 0 0;background:#fbfcfd}
+.author .avatar{width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.author strong{font-size:15px}
+.author p{font-size:14px;color:var(--soft);margin-top:3px}
 </style>
 </head>
 <body>
@@ -174,6 +181,7 @@ footer.site{border-top:1px solid var(--line)}
       <a href="ai-agent-tools.html">AI agents</a>
       <a href="sim-swap-fraud.html">SIM swap</a>
       <a href="about.html">About</a>
+      <a href="pay/index.html">PaymentSafe</a>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -206,6 +214,13 @@ footer.site{border-top:1px solid var(--line)}
       <p style="color:#5b6b7a;font-size:14.5px;margin-top:34px;padding-top:18px;border-top:1px solid #e4e9ee">
         By Manoj Kumar Mansingh. Menu names differ between brands and Android versions, so if a path does not match your phone, search the setting name in your Settings search box.
       </p>
+      <div class="author">
+        <div class="avatar">MK</div>
+        <div>
+          <strong>Manoj Kumar Mansingh</strong>
+          <p>I write these guides after testing things on my own phones, and I correct them when readers tell me I got something wrong. Based in India. <a href="about.html">More about me</a>.</p>
+        </div>
+      </div>
     </article>
   </div>
 </main>
@@ -221,12 +236,14 @@ footer.site{border-top:1px solid var(--line)}
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="pay/index.html">PaymentSafe</a>
+      <a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
         <h3>Legal</h3>
         <ul>
+          <li><a href="editorial-policy.html">Editorial policy</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
           <li><a href="terms.html">Disclaimer and terms</a></li>
         </ul>

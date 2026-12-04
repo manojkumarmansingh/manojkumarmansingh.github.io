@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A UPI request is not a payment. Here is how to tell the difference</title>
+<meta name="description" content="A collect request asks you to pay. Scammers dress it up as money coming in. How to read the screen before you enter your PIN.">
+<link rel="canonical" href="https://manojkumarmansingh.github.io/pay/upi-collect-request.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f7a5a">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5901079235698442" crossorigin="anonymous"></script>
+<style>
+:root{
+  --ink:#12181f; --soft:#5b6b7a; --line:#e4e9ee; --bg:#fff;
+  --brand:#1552d6; --brand-soft:#eef3ff; --max:740px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.68;font-size:17px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+header.site{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:18px;letter-spacing:-.02em;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:30px;height:30px;border-radius:8px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:15px;font-weight:800;flex:none}
+.nav-links{display:flex;gap:22px;font-size:15px;font-weight:600;color:var(--soft)}
+.nav-links a{color:var(--soft)}
+.nav-links a:hover{color:var(--brand);text-decoration:none}
+.nav-links{display:none}
+@media(min-width:820px){.nav-links{display:flex}}
+
+/* hero */
+.hero{padding:44px 0 10px}
+.hero h1{font-size:32px;line-height:1.18;letter-spacing:-.025em;font-weight:800;max-width:20ch}
+.hero p{color:var(--soft);margin-top:14px;font-size:17.5px;max-width:56ch}
+@media(min-width:820px){.hero{padding:64px 0 14px}.hero h1{font-size:46px}}
+
+/* cards */
+.grid{display:grid;gap:16px;padding:32px 0 48px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}}
+.card{display:block;border:1px solid var(--line);border-radius:14px;padding:20px;
+  color:inherit;background:#fff;transition:.16s}
+.card:hover{border-color:#c9d6e6;text-decoration:none;transform:translateY(-1px);
+  box-shadow:0 8px 24px rgba(18,24,31,.06)}
+.card .kicker{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--brand);margin-bottom:8px}
+.card h2{font-size:19px;line-height:1.3;letter-spacing:-.015em;margin-bottom:8px}
+.card p{color:var(--soft);font-size:15px}
+.card .meta{margin-top:12px;font-size:13px;color:#8494a3}
+
+/* article */
+article{padding:36px 0 24px}
+article h1{font-size:31px;line-height:1.2;letter-spacing:-.025em;font-weight:800}
+@media(min-width:820px){article h1{font-size:40px}}
+.byline{color:var(--soft);font-size:14px;margin-top:14px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+article h2{font-size:23px;margin:34px 0 12px;letter-spacing:-.015em}
+article h3{font-size:19px;margin:26px 0 8px}
+article p{margin:14px 0}
+article ul,article ol{margin:14px 0 14px 22px}
+article li{margin:8px 0}
+article strong{font-weight:700}
+.callout{background:var(--brand-soft);border-left:3px solid var(--brand);
+  padding:14px 18px;border-radius:0 10px 10px 0;margin:22px 0;font-size:16px}
+.callout p{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:#f7f9fc;font-size:13.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
+.toc{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:26px 0}
+.toc p{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--soft);margin:0 0 8px}
+.toc ol{margin:0 0 0 18px;font-size:15.5px}
+.toc li{margin:5px 0}
+
+/* footer */
+footer.site{border-top:1px solid var(--line);padding:34px 0 44px;margin-top:20px;
+  color:var(--soft);font-size:14px;background:#fbfcfd}
+.foot-grid{display:grid;gap:22px}
+@media(min-width:700px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer.site a{color:var(--soft)}
+footer.site a:hover{color:var(--brand)}
+footer.site h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);margin-bottom:10px}
+footer.site ul{list-style:none;display:grid;gap:7px}
+.legal{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:#8494a3}
+
+/* utility */
+.legal-page{padding:36px 0 60px}
+.legal-page h1{font-size:29px;letter-spacing:-.02em;margin-bottom:8px}
+.legal-page .updated{color:var(--soft);font-size:14px;margin-bottom:26px}
+.legal-page h2{font-size:19px;margin:28px 0 10px}
+.legal-page p{margin:12px 0}
+.legal-page ul{margin:12px 0 12px 22px}
+.legal-page li{margin:6px 0}
+.back{display:inline-block;margin-bottom:18px;font-size:15px;font-weight:600}
+
+.section-sep{border-top:1px solid var(--line)}
+.latest{display:block;border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:26px;max-width:520px;color:inherit;background:#fff;transition:.16s}
+.latest:hover{border-color:#c9d6e6;text-decoration:none;box-shadow:0 8px 24px rgba(18,24,31,.06)}
+.latest .kicker{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin-bottom:8px}
+.latest h2{font-size:20px;line-height:1.3;letter-spacing:-.015em;margin:0}
+.latest p{color:var(--soft);font-size:15px;margin-top:8px}
+
+/* ---- polish pass ---- */
+html{scroll-padding-top:92px}
+body{overflow-x:hidden}
+section{scroll-margin-top:92px}
+a{overflow-wrap:anywhere}
+
+.hero{background:linear-gradient(180deg,#f2f7ff 0%,#fbfdff 100%);
+  border:1px solid var(--line);border-radius:20px;padding:30px 24px 32px;margin-top:26px}
+.hero h1{font-size:30px;max-width:24ch}
+.hero p{margin-top:12px}
+@media(min-width:820px){.hero{padding:52px 44px 56px}.hero h1{font-size:44px}}
+
+.section-sep{padding:52px 0}
+.section-sep + .section-sep{padding-top:44px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--brand);background:var(--brand-soft);
+  padding:6px 11px;border-radius:999px;margin-bottom:14px}
+.legal-page{padding:0 20px;max-width:760px}
+.legal-page h1{font-size:27px;margin-bottom:6px}
+.legal-page h2{font-size:18px;margin-top:26px}
+.legal-page p,.legal-page li{font-size:16.5px}
+.legal-page .updated{margin-bottom:22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+
+article h2{font-size:22px;margin-top:36px;padding-top:6px}
+article p{font-size:17px}
+.byline{border-bottom:1px solid var(--line)}
+
+/* mobile quick nav */
+.quicknav{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;background:#fff;
+  border-top:1px solid var(--line);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.quicknav::-webkit-scrollbar{display:none}
+.quicknav a{flex:none;font-size:13.5px;font-weight:700;color:var(--soft);background:#f4f7fb;
+  padding:7px 13px;border-radius:999px;white-space:nowrap}
+.quicknav a:hover{color:var(--brand);text-decoration:none;background:var(--brand-soft)}
+@media(min-width:820px){.quicknav{display:none}}
+
+.ad-slot{display:none;max-width:760px;margin:32px auto;padding:0 20px;text-align:center}
+.ad-slot.on{display:block}
+.ad-label{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9aa8b5;
+  margin-bottom:6px;font-weight:700}
+.totop{display:inline-block;margin-top:22px;font-size:14px;font-weight:700;color:var(--brand)}
+footer.site{border-top:1px solid var(--line)}
+
+.ad-slot{display:none;max-width:760px;margin:32px auto;padding:0 20px;text-align:center}
+.ad-slot.on{display:block}
+.ad-label{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9aa8b5;margin-bottom:6px;font-weight:700}
+.article-head{padding:36px 0 0}
+.article-head h1{font-size:31px;line-height:1.2;letter-spacing:-.025em;font-weight:800}
+@media(min-width:820px){.article-head h1{font-size:40px}}
+.cards{display:grid;gap:16px;padding:8px 0 8px}
+@media(min-width:700px){.cards{grid-template-columns:1fr}}
+
+
+.author{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;
+  padding:16px;margin:34px 0 0;background:#fbfcfd}
+.author .avatar{width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.author strong{font-size:15px}
+.author p{font-size:14px;color:var(--soft);margin-top:3px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span> PaymentSafe</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="upi-collect-request.html">UPI requests</a>
+      <a href="wrong-upi-transfer.html">Wrong transfer</a>
+      <a href="qr-code-scam.html">QR scams</a>
+      <a href="loan-app-check.html">Loan apps</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="narrow">
+    <div class="article-head"><h1>How to tell a UPI request from money arriving</h1></div>
+    <article>
+<p>Most UPI fraud that works does not need a stolen password or a hacked phone. It needs you to approve one request without reading it properly. This is the single most common way money leaves an account, and the warning is on the screen you are already looking at.</p>
+
+<h2>Two directions, one button</h2>
+<p>UPI moves money in two directions. A transfer you start sends money out. A collect request, also called a payment request, is started by someone else and asks you to approve sending money. Both end with the same PIN screen.</p>
+<p>That is the trap. A scammer sends a collect request, then calls or messages you saying they are sending money and you must approve it. If you enter your PIN, you are not receiving. You are paying.</p>
+
+<h2>How to read the screen</h2>
+<ul>
+<li>The button says <strong>Pay</strong>, <strong>Approve</strong> or <strong>Pay now</strong>. That means money leaves.</li>
+<li>The screen shows <strong>Pay to</strong> or <strong>Debiting from</strong> your account, not crediting to it.</li>
+<li>There is a name and often a UPI ID for the person being paid. Read it. If it is not the person you are talking to, stop.</li>
+<li>No legitimate transfer into your account ever asks you for a PIN. Money arriving needs nothing from you.</li>
+</ul>
+
+<div class="callout"><p><strong>The rule to memorise:</strong> you only ever enter your UPI PIN to send money. Never to receive it. Anyone asking you to approve a request to receive money is trying to take money.</p></div>
+
+<h2>The common scripts</h2>
+<p>Someone buying something you listed online says they are sending payment and asks you to approve the request. Someone claiming to be from your bank says a refund needs your approval. Someone offers to send money first to build trust, then sends a request instead.</p>
+<p>All three end the same way. The request is money out, dressed up as money in.</p>
+
+<h2>If you already approved one</h2>
+<p>Call your bank immediately and report an unauthorised transaction. Report it at cybercrime.gov.in or on 1930. The faster it is reported, the better the chance the receiving account is still frozen with the money inside. Do not wait to see if it reverses on its own.</p>
+
+<h2>What to do instead</h2>
+<p>When someone says they are sending you money, do nothing. No PIN, no approval, no clicking. Check your own balance or transaction history a minute later. Money that was actually sent appears there without your involvement.</p>
+      <p style="color:#5b6b7a;font-size:14.5px;margin-top:34px;padding-top:18px;border-top:1px solid #e4e9ee">
+        By Manoj Kumar Mansingh. App names and screens differ between banks, so if a path does not match your app, search the setting name inside the app itself.
+      </p>
+      <div class="author">
+        <div class="avatar">MK</div>
+        <div>
+          <strong>Manoj Kumar Mansingh</strong>
+          <p>I write these guides after testing things on my own phones, and I correct them when readers tell me I got something wrong. Based in India. <a href="../about.html">More about me</a>.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:10px"><span class="brand-mark">P</span> PaymentSafe</a>
+        <p style="max-width:36ch">Plain-English guides to keeping your money safe on UPI, cards and banking apps in India.</p>
+      </div>
+      <div>
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="upi-collect-request.html">UPI requests</a></li>
+          <li><a href="wrong-upi-transfer.html">Wrong transfer</a></li>
+          <li><a href="qr-code-scam.html">QR scams</a></li>
+          <li><a href="loan-app-check.html">Loan apps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>More</h3>
+        <ul>
+          <li><a href="../index.html">Gadgets Mist</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">&copy; 2026 PaymentSafe. Part of the Gadgets Mist site. Independent, and not affiliated with any bank, payment app or the NPCI.</p>
+  </div>
+</footer>
+</body>
+</html>
